@@ -9,7 +9,6 @@ I build AI-powered developer tools that ship to production, and contribute to op
 - 🛠️ **Developer Experience & workflow automation** — I work at [LinearB](https://linearb.io) on [gitStream](https://github.com/linear-b/gitstream), automating code review, PR routing and merge policies so engineers spend less time waiting and more time shipping.
 - 🤖 **AI-assisted engineering** — building [MCP](https://modelcontextprotocol.io) servers and agent tooling, and wiring AI into everyday dev workflows (code review, CI, release automation).
 - ⚙️ **GitHub Actions** — my coverage-comment actions are used by teams at AWS, Microsoft and Node.js.
-- 🎤 **Speaking** — my current talk is [We changed nothing. Production broke anyway.](https://sessionize.com/s/MishaKav/we-changed-nothing.-production-broke-anyway/202260), about debugging incidents when nobody deployed anything. Available in English, Russian and Hebrew.
 - 🎓 **Certified** — Claude Certified Architect – Foundations (Anthropic), GitHub Copilot and GitHub Actions (GitHub).
 
 <a href="https://www.credly.com/badges/fb681090-d8fa-497b-b67f-0da0aeeae213/public_url"><img src="https://images.credly.com/size/340x340/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" width="110" alt="Claude Certified Architect – Foundations" /></a>
