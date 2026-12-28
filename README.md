@@ -19,7 +19,8 @@ I build AI-powered developer tools that ship to production, and contribute to op
 [![wakatime](https://wakatime.com/badge/user/f838c8aa-c197-42f0-b335-cd1d26159dfd.svg)](https://wakatime.com/@f838c8aa-c197-42f0-b335-cd1d26159dfd)
 ![Profile views](https://komarev.com/ghpvc/?username=MishaKav&base=654)
 
-<a href="https://github.com/MishaKav"><img align="center" src="https://github-stats-extended.vercel.app/api?username=MishaKav&show_icons=true&theme=default&hide_title=false&include_all_commits=false" alt="Misha's GitHub stats" /></a>
+<a href="https://github.com/MishaKav"><img align="center" width="407" src="https://github-stats-extended.vercel.app/api?username=MishaKav&show_icons=true&theme=default&hide_title=false&include_all_commits=false" alt="Misha's GitHub stats" /></a>
+<a href="https://github.com/MishaKav"><img align="center" width="309" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MishaKav&layout=compact&hide=css,html" alt="Misha's most used languages" /></a>
 
 <a href="https://github.com/MishaKav"><img src="https://github-readme-activity-graph.vercel.app/graph?username=MishaKav&theme=github-light&area=true&height=300" alt="Misha's GitHub contribution graph" /></a>
 
