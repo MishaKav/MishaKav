@@ -19,13 +19,9 @@ I build AI-powered developer tools that ship to production, and contribute to op
 [![wakatime](https://wakatime.com/badge/user/f838c8aa-c197-42f0-b335-cd1d26159dfd.svg)](https://wakatime.com/@f838c8aa-c197-42f0-b335-cd1d26159dfd)
 ![Profile views](https://komarev.com/ghpvc/?username=MishaKav&base=654)
 
-<a href="https://github.com/MishaKav">
-  <img align="center" src="https://github-stats-extended.vercel.app/api?username=MishaKav&show_icons=true&theme=default&hide_title=false&include_all_commits=false" alt="Misha's GitHub stats" />
-</a>
+<a href="https://github.com/MishaKav"><img align="center" src="https://github-stats-extended.vercel.app/api?username=MishaKav&show_icons=true&theme=default&hide_title=false&include_all_commits=false" alt="Misha's GitHub stats" /></a>
 
-<a href="https://github.com/MishaKav">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MishaKav&theme=github-light&area=true&height=300" alt="Misha's GitHub contribution graph" />
-</a>
+<a href="https://github.com/MishaKav"><img src="https://github-readme-activity-graph.vercel.app/graph?username=MishaKav&theme=github-light&area=true&height=300" alt="Misha's GitHub contribution graph" /></a>
 
 ---
 
@@ -137,18 +133,10 @@ I build AI-powered developer tools that ship to production, and contribute to op
 ---
 
 #### You can reach me here:  
-<a href="https://www.linkedin.com/in/MishaKav/" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-<a href="https://sessionize.com/MishaKav/" target="_blank">
-    <img src="https://img.shields.io/badge/sessionize-1AB394?style=for-the-badge&logo=sessionize&logoColor=white" alt="Sessionize" />
-  </a>
-<a href="https://www.instagram.com/mishakav/" target="_blank">
-    <img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-<a href="mailto:misha.kav@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
- </a>
+<a href="https://www.linkedin.com/in/MishaKav/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://sessionize.com/MishaKav/" target="_blank"><img src="https://img.shields.io/badge/sessionize-1AB394?style=for-the-badge&logo=sessionize&logoColor=white" alt="Sessionize" /></a>
+<a href="https://www.instagram.com/mishakav/" target="_blank"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:misha.kav@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
 
 ![](https://hit.yhype.me/github/profile?user_id=289035)
