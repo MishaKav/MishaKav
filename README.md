@@ -23,8 +23,9 @@ I build AI-powered developer tools that ship to production, and contribute to op
 <a href="https://github.com/MishaKav">
   <img align="center" src="https://github-stats-extended.vercel.app/api?username=MishaKav&show_icons=true&theme=default&hide_title=false&include_all_commits=false" alt="Misha's GitHub stats" />
 </a>
+
 <a href="https://github.com/MishaKav">
-  <img align="center" src="https://streak-stats.demolab.com?user=MishaKav" alt="Misha's GitHub streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MishaKav&theme=github-light&area=true&height=300" alt="Misha's GitHub contribution graph" />
 </a>
 
 ---
